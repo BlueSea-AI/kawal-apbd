@@ -2,7 +2,7 @@
   "fiscal_year": 2026,
   "djpk_periode": 12,
   "bps_year": 2026,
-  "generated_at": "2026-11-26T15:02:22+00:00",
+  "generated_at": "2026-12-01T18:59:35+00:00",
   "is_verified_real_data": true,
   "coverage_scope": "Nasional Penuh (38 Provinsi + Seluruh Kab/Kota Otonom DJPK)",
   "data_sources": [
@@ -17,28 +17,28 @@
   "total_kab_kota_samples": 508,
   "total_kabupaten": 415,
   "total_kota": 93,
-  "total_provinsi_apbd_triliun": 368.03,
-  "total_provinsi_realisasi_triliun": 221.09,
-  "total_kab_kota_apbd_triliun": 965.04,
-  "total_kab_kota_realisasi_triliun": 619.05,
-  "total_apbd_triliun": 1333.06,
-  "total_realisasi_triliun": 840.15,
-  "avg_serapan_pct": 66.4,
-  "avg_hkpd_score": 32.8,
+  "total_provinsi_apbd_triliun": 357.11,
+  "total_provinsi_realisasi_triliun": 236.48,
+  "total_kab_kota_apbd_triliun": 954.47,
+  "total_kab_kota_realisasi_triliun": 635.96,
+  "total_apbd_triliun": 1311.57,
+  "total_realisasi_triliun": 872.44,
+  "avg_serapan_pct": 68.2,
+  "avg_hkpd_score": 33.9,
   "avg_pegawai_pct": 44.4,
-  "avg_modal_pct": 11.0,
-  "avg_infrastruktur_pct": 11.0,
+  "avg_modal_pct": 11.1,
+  "avg_infrastruktur_pct": 11.1,
   "avg_pendidikan_pct": null,
-  "avg_pad_ratio_pct": 21.3,
+  "avg_pad_ratio_pct": 21.2,
   "avg_birokrasi_pct": 44.4,
   "avg_publik_pct": 55.6,
   "avg_ipm": 76.59,
   "avg_poverty_pct": 8.07,
   "avg_tpt_pct": 4.75,
   "grade_distribution": {
-    "hijau": 1,
-    "kuning": 58,
-    "merah": 487
+    "hijau": 3,
+    "kuning": 60,
+    "merah": 483
   },
   "fiscal_cluster_distribution": {
     "Tinggi": 182,
@@ -47,17 +47,17 @@
   },
   "provinsi_aggregates": {
     "count": 38,
-    "total_apbd_triliun": 368.03,
-    "total_realisasi_triliun": 221.09,
-    "avg_serapan_pct": 64.5,
-    "avg_hkpd_score": 46.2,
+    "total_apbd_triliun": 357.11,
+    "total_realisasi_triliun": 236.48,
+    "avg_serapan_pct": 68.4,
+    "avg_hkpd_score": 47.9,
     "avg_pegawai_pct": 35.8,
-    "avg_modal_pct": 12.0,
-    "avg_pad_ratio_pct": 48.1,
+    "avg_modal_pct": 12.1,
+    "avg_pad_ratio_pct": 47.9,
     "grade_distribution": {
-      "hijau": 1,
-      "kuning": 9,
-      "merah": 28
+      "hijau": 3,
+      "kuning": 8,
+      "merah": 27
     },
     "fiscal_cluster_distribution": {
       "Tinggi": 13,
@@ -67,17 +67,17 @@
   },
   "kab_kota_aggregates": {
     "count": 508,
-    "total_apbd_triliun": 965.04,
-    "total_realisasi_triliun": 619.05,
-    "avg_serapan_pct": 66.5,
-    "avg_hkpd_score": 31.8,
-    "avg_pegawai_pct": 45.1,
-    "avg_modal_pct": 10.9,
-    "avg_pad_ratio_pct": 19.3,
+    "total_apbd_triliun": 954.47,
+    "total_realisasi_triliun": 635.96,
+    "avg_serapan_pct": 68.2,
+    "avg_hkpd_score": 32.9,
+    "avg_pegawai_pct": 45.0,
+    "avg_modal_pct": 11.0,
+    "avg_pad_ratio_pct": 19.2,
     "grade_distribution": {
       "hijau": 0,
-      "kuning": 49,
-      "merah": 459
+      "kuning": 52,
+      "merah": 456
     },
     "kabupaten_count": 415,
     "kota_count": 93,
@@ -90,15 +90,15 @@
   "top_efficient_ids": [
     "kota-3578",
     "kab-5103",
-    "kota-1275",
-    "kab-5104",
-    "kota-3374"
+    "kota-3374",
+    "prov-63",
+    "kota-1275"
   ],
   "needs_attention_ids": [
-    "kab-9403",
+    "kab-5320",
     "kab-9126",
     "kab-9303",
-    "kab-5304",
-    "kab-5317"
+    "kab-5317",
+    "kab-5304"
   ]
 }
